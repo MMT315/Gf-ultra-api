@@ -1,0 +1,8 @@
+name = "gf-mode-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-10"
+
+[vars]
+ALLOWED_ORIGIN = "https://mmt315.github.io"
+GAPGPT_API_URL = "https://REPLACE-WITH-GAPGPT-CHAT-COMPLETIONS-ENDPOINT"
+DEFAULT_MODEL = "gpt-4o-mini"
